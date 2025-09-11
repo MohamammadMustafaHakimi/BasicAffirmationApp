@@ -1,7 +1,11 @@
-Affirmations App - Solution Code
+Affirmations App - Starter Code
 ================================
 
+<<<<<<< HEAD
 Solution code for the Android Basics with Compose: Affirmations app.
+=======
+Starter code for the Android Basics with Compose: Affirmations app.
+>>>>>>> starter
 
 
 Introduction
